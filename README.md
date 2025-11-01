@@ -86,5 +86,5 @@ Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para ma
 
 ## 👥 Autores
 
-* **Lineker Xavier** - *Trabalho Inicial* - [@seu-usuario](https://github.com/jucaodamontanha)
+* **Lineker Xavier** - *Trabalho Inicial* - [LinekerXavier](https://github.com/jucaodamontanha)
 
