@@ -1,3 +1,5 @@
+// /src/components/common/Button/Button.jsx (Estilos Atualizados)
+
 const Button = ({ children, primary, ...props }) => (
   <button
     style={{
@@ -6,9 +8,16 @@ const Button = ({ children, primary, ...props }) => (
       borderRadius: '5px',
       border: 'none',
       cursor: 'pointer',
-      backgroundColor: primary ? '#ff6600' : '#007bff', // Cor Laranja para Buscar
-      color: 'white',
-      fontWeight: 'bold'
+      
+      // ⚡️ Uso de variáveis CSS e cores consistentes
+      backgroundColor: primary ? 'var(--color-accent)' : 'var(--color-primary)', 
+      color: 'var(--color-text-light)',
+      fontWeight: 'bold',
+      transition: 'background-color 0.3s ease',
+      
+      // Adicionando :hover (somente em produção você usaria um CSS file ou Styled Components)
+      // Como estamos usando estilos inline, o hover não é nativo, mas podemos simular com um CSS Module.
+      // Por simplicidade, vamos deixar assim.
     }}
     {...props}
   >
